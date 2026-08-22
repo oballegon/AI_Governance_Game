@@ -1,6 +1,8 @@
 # Supplementary Materials to *Teaching AI Governance in Management Education*
 
-> Ballester, O. (2026). Teaching AI governance in management education: A serious game for accountable decision-making under uncertainty. *The International Journal of Management Education*.
+This GitHub repo contains the supplementary materials to the following article. If you use the materials, please, cite the original article and Materials as follows: 
+> Ballester, O. (2026). Teaching AI governance in management education: A serious game for accountable decision-making under uncertainty. *The International Journal of Management Education*. https://doi.org/10.1016/j.ijme.2026.101514
+> 
 
 **"Leading in the Age of AI"** is a card-based serious game for teaching AI governance in management education. Student teams take asymmetric C-suite roles and deploy an AI initiative under organisational constraints: they negotiate competing priorities, allocate a fixed budget across mitigations, respond to disruptive events, and produce a **Model Card** that justifies the decision. The game frames AI governance as *accountable decision-making under uncertainty*.
 
